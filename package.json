@@ -1,0 +1,20 @@
+{
+  "name": "pi-multiline",
+  "version": "0.1.0",
+  "description": "Adaptive multiline editor extension for Pi",
+  "type": "module",
+  "keywords": [
+    "pi-package"
+  ],
+  "pi": {
+    "extensions": [
+      "./adaptive-multiline-editor.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": ">=0.83.0 <1.0.0",
+    "@earendil-works/pi-tui": ">=0.83.0 <1.0.0"
+  },
+  "license": "MIT",
+  "author": "Jason Stavers"
+}
