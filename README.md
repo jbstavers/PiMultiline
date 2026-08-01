@@ -1,13 +1,13 @@
 # PiMultiline
 
-PiMultiline is a standalone adaptive multiline editor extension for Pi. It keeps the usual one-line prompt workflow while making multiline prompts easier to write.
+PiMultiline is a simple adaptive multiline editor extension for Pi. It keeps the usual one-line prompt workflow while making multiline prompts easier to write. Based on the adaptive behavior in the Codex GUI app. 
 
 ## Features
 
-- Enter submits a one-line prompt and inserts a newline after the prompt becomes multiline.
-- Shift+Enter starts a multiline prompt explicitly.
-- Cmd+Enter submits a multiline prompt. Ctrl+Enter is the equivalent fallback.
-- Ctrl+U cuts the whole prompt, and Ctrl+Y restores it. This is useful when you need to clear a long prompt temporarily and then bring it back.
+- Enter submits a one-line prompt (standard behavior), but if the prompt contains newlines, Enter inserts a newline and does not submit.
+- Shift+Enter inserts a newline (standard behavior).
+- Cmd+Enter or Cntrl+Enter submits a multiline prompt. 
+- Ctrl+U cuts the whole prompt, and Ctrl+Y restores it. Standard Pi behavior is that Ctrl-U cuts the current line only. 
 - The editor displays a `MULTILINE · ⌘↵ send` hint on multiline prompts.
 
 ## Key bindings
@@ -55,7 +55,7 @@ This extension changes the interactive TUI editor only. It does not add tools, c
 
 ## Compatibility
 
-Testing note: the package and source checks in this repository were run with Pi 0.83.0. Full key-by-key behavior requires an interactive TUI session. PiMultiline targets Pi's current TypeScript extension APIs and may need updates if those APIs change, especially the private `killRing` field or `setEditorComponent` behavior.
+Testing note: the package and source checks in this repository were run with Pi 0.83.0, running on MacOS 26. Full key-by-key behavior requires an interactive TUI session. PiMultiline targets Pi's current TypeScript extension APIs and may need updates if those APIs change, especially the private `killRing` field or `setEditorComponent` behavior.
 
 ## License
 
